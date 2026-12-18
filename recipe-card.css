@@ -1,0 +1,76 @@
+@import url("https://fonts.googleapis.com/css?family=Lato:300,400,900");
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+html { font: 16px "Lato", sans-serif; }
+
+body {
+    background-color: #333333;
+    color: #ffffff;
+    font-family: "Lato", sans-serif;
+    font-weight: 300;
+}
+
+main {
+    position: relative;
+    width: 983px;
+    height: 533px;
+    margin: 75px auto;
+    background: url("images/food-image-bg.png") no-repeat center / cover;
+    border-radius: 10px;
+}
+
+h1 {
+    position: absolute;
+    top: 38px;
+    left: 388px;
+    font-size: 3.5rem;
+    font-weight: 900;
+    text-transform: uppercase;
+    line-height: 1.1;
+}
+
+.recipies-info {
+    position: absolute;
+    top: 44px;
+    left: 117px;
+    display: flex;
+}
+
+.recipies-info p {
+    margin-right: 30px;
+    font-size: 0.8rem;
+    font-weight: 400;
+}
+
+.recipies-info span {
+    color: #b5c640;
+    font-weight: 900;
+}
+
+.btn-primary {
+    position: absolute;
+    top: 81px;
+    left: 252px;
+    padding: 8px 20px;
+    background: transparent;
+    color: #ffffff;
+    border: 2px solid #ffffff;
+    border-radius: 25px;
+    font-size: 0.8rem;
+    cursor: pointer;
+}
+
+.prep-steps {
+    position: absolute;
+    top: 125px;
+    left: 399px;
+    width: 530px;
+    list-style: none;
+}
+
+.step {
+    margin-bottom: 30px;
+    font-size: 0.8rem;
+    line-height: 1.3;
+}
